@@ -61,13 +61,13 @@ b. wrap ANTS, Slicer, PyMVPA, PyXNAT
 a. relocation handling, relative paths
 b. add loops and conditionals on workflows
 c. graphical interface/alternative (vistrails)
-(CG: as an inspiration have a look at this: http://www.knime.org/)
+(CG: as an inspiration have a look at "this":http://www.knime.org/)
 d. metadata generation and extraction for inserting into databases (enhanced provenance tracking)
 e. xnat/hid integration
 f. backward compatibility, seamless upgrade of processed workflows with new versions of nipype
 g. progress tracking across distributed computation (enhanced diagnostic and reporting)
 (CG: even for local execution.)
-h. centralized common workflows (e.g., see github.com/satra/mindflows)
+h. centralized common workflows (e.g., see "mindflows":github.com/satra/mindflows)
 (CG: community portal)
 i. web interface for canned workflows (e.g., hospital environments)
 j. support for semi-automatic pipelines (when some steps need to be
