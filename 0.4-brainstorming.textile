@@ -1,4 +1,3 @@
-
 1. Git workflow:  getting on the same page (we should have a solid model and possibly extend gitwash to reflect our model of development)
 a. who has merge rights to nipy/nipype  master?
 b. who has merge rights to nipy/nipype maint/0.3
@@ -7,7 +6,7 @@ c. gitwash:
     - who to review
     - who to send pull request to (dependency on which brainch it will merge into)?
     - adding tools/suggestions from recent posts to nipy
-
+    - clear guideline about which branch (master or maint/0.3) to fork. (API changes vs API extensions.)
 
 2. - nipy umbrella integration
 
@@ -15,7 +14,7 @@ a. integrate other nipy projects with nipype
 
    Examples:
    - nibabel for auto file-format conversion between nodes
-   - nipy for model specification and estimation
+   - nipy for model specification and estimation (I have started doing this (and got sidetracked): http://github.com/chrisfilo/nipype/tree/nipy_glm)
    - nitime for 'resting' connectivity analysis
    - dipy nodes for clustering
 
@@ -28,14 +27,18 @@ a. adding functionality to traits, adding more logic cases
                 handling file manipulation 
 
                (e.g., ANTS command lines)
+               Camino (which would be nice to have included in the future) uses stdin
+               and stdout for file input output. We might want to keep that in mind
+               while making changes.
 b.logging
 c.adding setup.py to testing directories
 d. traits features/bugs/incompatibilities (eeky solutions):
-  1. dynamic traits are not pickled properly
+  1. dynamic traits are not pickled properly (CF: And not deepcopied properly either).
   2. metadata are class specific, not trait instance specific
   3. graphical traits do not take undefined as a state
-e. should interface and workflow be separate?
+e. should interface and workflow be separate? (CF: You mean Interface and Node? If so +1)
 f. automated test against different versions of software+dependencies on different platforms?
+(CF: Let's start with automated tutorial running.)
 g. integration with ipython 0.11, connectome viewer, slicer
 
 4. - interfaces:
@@ -44,20 +47,29 @@ part 1. metadata + api stabilization + tests
 a. what is the set of metadata a trait can have and what are their defaults (if not none)
 b. additional logical metadata:  e.g., requiresoneof
 c. is the api stable?
+(CF: No - we need to once again think about unifying inputs and outputs names.)
 d. standardized unit testing for interfaces.
 
 part 2. additional interfaces
 a. finish wrapping freesurfer, spm, afni and fsl interfaces (complete support by 0.4)
+(CF: What are we missing from SPM? And FSL (apart from TBSS)?)
+
 b. wrap ANTS, Slicer, PyMVPA, PyXNAT
+(CF: Slicer is basically ready... when Enthought will fix pickle and deepcopy bugs :/)
 
 5. - workflow:
 
 a. relocation handling, relative paths
 b. add loops and conditionals on workflows
 c. graphical interface/alternative (vistrails)
+(CF: as an inspiration have a look at this: http://www.knime.org/)
 d. metadata generation and extraction for inserting into databases (enhanced provenance tracking)
 e. xnat/hid integration
 f. backward compatibility, seamless upgrade of processed workflows with new versions of nipype
 g. progress tracking across distributed computation (enhanced diagnostic and reporting)
+(CF: even for local execution.)
 h. centralized common workflows (e.g., see github.com/satra/mindflows)
+(CF: community portal)
 i. web interface for canned workflows (e.g., hospital environments)
+j. support for semi-automatic pipelines (when some steps need to be
+done manually).
