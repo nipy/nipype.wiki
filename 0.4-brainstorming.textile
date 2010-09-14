@@ -7,6 +7,7 @@ c. gitwash:
     - who to send pull request to (dependency on which brainch it will merge into)?
     - adding tools/suggestions from recent posts to nipy
     - clear guideline about which branch (master or maint/0.3) to fork. (API changes vs API extensions.)
+d. Use of common tag in commit messages : eg BUG, ENH, DOC, FA 
 
 2. - nipy umbrella integration
 
@@ -55,6 +56,8 @@ a. finish wrapping freesurfer, spm, afni and fsl interfaces (complete support by
 (CG: What are we missing from SPM? And FSL (apart from TBSS)?)
 b. wrap ANTS, Slicer, PyMVPA, PyXNAT
 (CG: Slicer is basically ready... when Enthought will fix pickle and deepcopy bugs :/)
+c. wrap "canica" for ica analysis
+
 
 5. - workflow:
 
