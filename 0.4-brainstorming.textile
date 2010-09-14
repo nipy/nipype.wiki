@@ -33,12 +33,12 @@ a. adding functionality to traits, adding more logic cases
 b.logging
 c.adding setup.py to testing directories
 d. traits features/bugs/incompatibilities (eeky solutions):
-  1. dynamic traits are not pickled properly (CF: And not deepcopied properly either).
+  1. dynamic traits are not pickled properly (CG: And not deepcopied properly either).
   2. metadata are class specific, not trait instance specific
   3. graphical traits do not take undefined as a state
-e. should interface and workflow be separate? (CF: You mean Interface and Node? If so +1)
+e. should interface and workflow be separate? (CG: You mean Interface and Node? If so +1)
 f. automated test against different versions of software+dependencies on different platforms?
-(CF: Let's start with automated tutorial running.)
+(CG: Let's start with automated tutorial running.)
 g. integration with ipython 0.11, connectome viewer, slicer
 
 4. - interfaces:
@@ -47,28 +47,28 @@ part 1. metadata + api stabilization + tests
 a. what is the set of metadata a trait can have and what are their defaults (if not none)
 b. additional logical metadata:  e.g., requiresoneof
 c. is the api stable?
-(CF: No - we need to once again think about unifying inputs and outputs names.)
+(CG: No - we need to once again think about unifying inputs and outputs names.)
 d. standardized unit testing for interfaces.
 
 part 2. additional interfaces
 a. finish wrapping freesurfer, spm, afni and fsl interfaces (complete support by 0.4)
-(CF: What are we missing from SPM? And FSL (apart from TBSS)?)
+(CG: What are we missing from SPM? And FSL (apart from TBSS)?)
 b. wrap ANTS, Slicer, PyMVPA, PyXNAT
-(CF: Slicer is basically ready... when Enthought will fix pickle and deepcopy bugs :/)
+(CG: Slicer is basically ready... when Enthought will fix pickle and deepcopy bugs :/)
 
 5. - workflow:
 
 a. relocation handling, relative paths
 b. add loops and conditionals on workflows
 c. graphical interface/alternative (vistrails)
-(CF: as an inspiration have a look at this: http://www.knime.org/)
+(CG: as an inspiration have a look at this: http://www.knime.org/)
 d. metadata generation and extraction for inserting into databases (enhanced provenance tracking)
 e. xnat/hid integration
 f. backward compatibility, seamless upgrade of processed workflows with new versions of nipype
 g. progress tracking across distributed computation (enhanced diagnostic and reporting)
-(CF: even for local execution.)
+(CG: even for local execution.)
 h. centralized common workflows (e.g., see github.com/satra/mindflows)
-(CF: community portal)
+(CG: community portal)
 i. web interface for canned workflows (e.g., hospital environments)
 j. support for semi-automatic pipelines (when some steps need to be
 done manually).
