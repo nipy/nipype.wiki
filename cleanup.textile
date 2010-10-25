@@ -1,0 +1,17 @@
+
+- logging + config
+
+- ensuring py2.5 compatibility for distribution
+
+- packaging (pypi)
+
+- doc cleanup
+  - no doc for building pure python interface
+
+- regression tests
+
+
+
+
+
+
