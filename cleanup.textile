@@ -1,14 +1,27 @@
 
-- logging + config
+- [SG] logging + config
 
 - ensuring py2.5 compatibility for distribution
+  - i think there was only one place (mri_convert) where this is a problem and this has been addressed
 
-- packaging (pypi)
+- [SG] packaging (pypi)
 
 - doc cleanup
-  - no doc for building pure python interface
+  - [SG] no doc for building pure python interface
 
 - regression tests
+
+- [SG] move to ipython 0.10.1 with checks for backward compatibility
+- [SG] integrate xnat branch updates
+  - support for spm binary
+  - includes configurable deletion of working directory components
+  - should include configurable deletion of unneeded outputs
+
+- cleanup mindflows
+  - move all examples from nipype.examples to mindflows
+  - ensure mindflows packaged under externals
+
+
 
 
 
