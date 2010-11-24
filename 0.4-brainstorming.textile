@@ -54,9 +54,18 @@ d. standardized unit testing for interfaces.
 part 2. additional interfaces
 a. finish wrapping freesurfer, spm, afni and fsl interfaces (complete support by 0.4)
 (CG: What are we missing from SPM? And FSL (apart from TBSS)?)
-b. wrap ANTS, Slicer, PyMVPA, PyXNAT
+(MLW: There are many little FSL utilities that would be helpful, but it would be a huge project to wrap them all. 
+ In terms of TBSS, I think we should just put together workflows that replicate the TBSS shell script progression,
+ rather than wrap the shell scripts themselves.  This is something I've been planning on doing for a bit, we just
+ haven't focused on TBSS stuff yet so I haven't been able to find the time.)  
+ "Complete" Freesurfer support is also probably impossible (again, there are >300 or so FS binaries), but I can 
+ continue working on the various important surface utilities.
+b. There should be heuristic interfaces for some of the more common things fslmaths does -- ie temporal filter,
+ isotropic smoothing, etc.  That would let us be a little bit more transparent about the inputs, and it would make existing 
+ workflows easier to follow. - MLW
+c. wrap ANTS, Slicer, PyMVPA, PyXNAT (MLW Which PyMVPA?  that could be tricky)
 (CG: Slicer is basically ready... when Enthought will fix pickle and deepcopy bugs :/)
-c. wrap "canica" for ica analysis
+d. wrap "canica" for ica analysis
 
 
 5. - workflow:
@@ -75,3 +84,6 @@ h. centralized common workflows (e.g., see "mindflows":github.com/satra/mindflow
 i. web interface for canned workflows (e.g., hospital environments)
 j. support for semi-automatic pipelines (when some steps need to be
 done manually).
+g. it really needs to be a lot easier to datasink things in a clean way.  as it is now, something like
+ half of my script code is devoted to the generation of datasink directories that people unfamiliar with
+ my workflows can understand.  - MLW
