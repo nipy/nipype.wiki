@@ -1,0 +1,13 @@
+# Boston Nipype sprint (when: Sept 9, 2011, where: TBA)
+
+## Attendees (please add your name here)
+* Satrajit Ghosh
+* Chris Gorgolewski
+* Gael Varoquaux
+
+## Topics (please add topics and assign your name)
+* space saving improvements
+* documentation (especially for interface construction)
+* testing and coverage
+* pyxnat-nipype integration
+* reporting
