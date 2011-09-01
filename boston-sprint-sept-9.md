@@ -12,3 +12,5 @@
 * testing and coverage
 * pyxnat-nipype integration
 * reporting
+* version support in nipype
+* further exposure of nipy, nitime, and pymvpa algorithms through nipype
