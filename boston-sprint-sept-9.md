@@ -4,6 +4,7 @@
 * Satrajit Ghosh
 * Chris Gorgolewski
 * Gael Varoquaux
+* Alex Gramfort
 
 ## Topics (please add topics and assign your name)
 * space saving improvements
