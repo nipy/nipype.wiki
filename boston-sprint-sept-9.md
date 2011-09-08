@@ -1,4 +1,6 @@
-# Boston Nipype sprint (when: Sept 9, 2011, where: MIT 36-587 [map](whereis.mit.edu/?36-587))
+# Boston Nipype sprint 
+
+(when: Sept 9, 2011, where: MIT 36-587 [map](whereis.mit.edu/?36-587))
 
 ## Attendees (please add your name here)
 * Satrajit Ghosh
