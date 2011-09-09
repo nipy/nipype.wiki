@@ -9,6 +9,8 @@
 * Alex Gramfort
 
 ## Topics (please add topics and assign your name)
+* slicer
+* doc generation and test 
 * space saving improvements
 * documentation (especially for interface construction)
 * testing and coverage
@@ -16,3 +18,7 @@
 * reporting
 * version support in nipype
 * further exposure of nipy, nitime, and pymvpa algorithms through nipype
+* write graph out
+* nipeep
+* iterables to workflow level
+
