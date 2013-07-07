@@ -18,6 +18,7 @@
   - full coverage on base classes
   - regression tests using [testkraut](http://github.com/neurodebian/testkraut)
 - Installation check scripts
+- Allow better control over parallelization granularity control i.e. sending each subject as one job
 
 ## Additional architecture changes
 - AutoClone (a la NodeWrapper) + AutoName
