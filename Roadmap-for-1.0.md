@@ -1,4 +1,4 @@
-## Roadmap for 1.0 release (Tentative timeframe: Sept)
+## Tentative timeframe: Sept
 
 ## Nipype Enhancement Proposals (NEPs)
 - Reporting and provenance tracking
