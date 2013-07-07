@@ -1,13 +1,14 @@
-# Roadmap for 1.0 release (Tentative timeframe: Sept)
+## Roadmap for 1.0 release (Tentative timeframe: Sept)
 
-## Immediate Targets
+## Nipype Enhancement Proposals (NEPs)
 - Reporting and provenance tracking
 - Workflow
   - Semi Auto-connect
   - Nipype workflow grammar: Extend to old yaml spec??
   - Auto-convert
   - Move workflows to [BIPS](http://github.com/INCF/BrainImagingPipelines)
-  - Utility workflows (e.g., see: 
+  - Move examples/workflows to flat scripts using the workflow export functionality (e.g., see: https://gist.github.com/satra/5943885)
+  - Export workflow as testkraut starter spec
 - Interfaces
   - Auto-name: Move general functionality to base classes
   - Versioned traits
