@@ -1,4 +1,3 @@
 Welcome to the nipype wiki!
 
-[[0.4 brainstorming]]
-[[Model specification]]
+[[Roadmap for 1.0]]
