@@ -24,3 +24,5 @@
 15. Commit, tag, push
 16. Upload to pypi
     * make upload_to_pypi
+17. Change info.py to .dev and add a new header in changelog
+18. Commit and push
