@@ -11,3 +11,16 @@
 9. Change version number in doc/users/install.rst
 10. Remove add previous release to doc/documentation.rst
 11. Build docs and make sure everything looks good
+12. SSH to sourceforge 
+    * ssh gorgolewski,nipy@shell.sourceforge.net create
+    * ssh gorgolewski@shell.sourceforge.net
+13. Copy old docs for archiving:
+    * cd /home/project-web/nipy/htdocs/nipype
+    * mkdir <old_version>
+    * cp -ar [^0-9]* <old_version>
+14. Upload new documentation
+    * cd doc
+    * make sf_filo
+15. Commit, tag, push
+16. Upload to pypi
+    * make upload_to_pypi
