@@ -1,0 +1,1 @@
+To facilitate the contribution process, please read https://github.com/nipy/nipype/blob/master/CONTRIBUTING.md first.
