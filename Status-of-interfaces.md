@@ -1,3 +1,3 @@
-In this wiki, the different tools interfaced in nipype within each module are listed:
+In this wiki, the different tools included within software packages interfaced by nipype are listed:
 
 1. [[MRTrix]]
