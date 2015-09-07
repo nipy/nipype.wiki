@@ -1,5 +1,7 @@
 Welcome to the nipype wiki!
 
+[[Status of interfaces]]
+
 [[Roadmap for 1.0]]
 
 [[Contributing]]
