@@ -1,0 +1,94 @@
+# nipype.interfaces.mrtrix3
+
+List of executables in new MRTrix3. If checked, it is already implemented in nipype:
+
+- [ ] In ```bin/```:
+  - [ ] 5tt2gmwmi
+  - 5tt2vis
+  - 5ttedit
+  - [x] 5ttgen
+  - [ ] afdconnectivity
+  - [ ] amp2sh
+  - [ ] dcmedit
+  - [ ] dcminfo
+  - [ ] dirflip
+  - [ ] dirgen
+  - [ ] dirmerge
+  - [ ] dirorder
+  - [ ] dirsplit
+  - [ ] dirstat
+  - [ ] dwi2adc
+  - [x] dwi2fod
+  - [x] dwi2mask
+  - [ ] dwi2noise
+  - [ ] dwi2qbi
+  - [x] dwi2response
+  - [x] dwi2tensor
+  - [ ] dwiextract
+  - [ ] fixel2sh
+  - [ ] fixel2voxel
+  - [ ] fixelmult
+  - [ ] fixelthreshold
+  - [ ] fod2fixel
+  - [ ] gen_planar_ROI
+  - [ ] label2colour
+  - [x] labelconfig
+  - [ ] maskfilter
+  - [x] mesh2pve
+  - [ ] mrcalc
+  - [ ] mrcat
+  - [ ] mrclusterstats
+  - [ ] mrconnect
+  - [ ] mrconvert
+  - [ ] mrcrop
+  - [ ] mrfilter
+  - [ ] mrinfo
+  - [ ] mrmath
+  - [ ] mrresize
+  - [ ] mrstats
+  - [ ] mrthreshold
+  - [ ] mrtransform
+  - [ ] mrview
+  - [ ] peaks2amp
+  - [ ] sh2amp
+  - [ ] sh2peaks
+  - [ ] sh2power
+  - [ ] sh2response
+  - [ ] shbasis
+  - [ ] shconv
+  - [ ] shview
+  - [x] tck2connectome
+  - [x] tck2vtk
+  - [ ] tckedit
+  - [ ] tckfixcount
+  - [x] tckgen
+  - [ ] tckimport
+  - [ ] tckinfo
+  - [x] tckmap
+  - [ ] tcknodeextract
+  - [ ] tcknormalise
+  - [ ] tcksample
+  - [ ] tcksift
+  - [ ] tckstats
+  - [x] tensor2metric
+  - [ ] transformcalc
+  - [ ] tsfdivide
+  - [ ] tsfinfo
+  - [ ] tsfmult
+  - [ ] tsfthreshold
+  - [ ] warpinit
+- [ ] In ```scripts/```:
+  - [ ] act_anat_prepare_freesurfer
+  - [x] act_anat_prepare_fsl
+  - [ ] average_response
+  - [ ] blend
+  - [ ] convert_bruker
+  - data
+  - [ ] dwibiascorrect
+  - foreach
+  - [x] fs_parc_replace_sgm_first
+  - lib
+  - [ ] revpe_distcorr
+  - [ ] revpe_dwicombine
+
+# nipype.interfaces.mrtrix2
