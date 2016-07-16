@@ -6,7 +6,7 @@
 - Add a docker-based alternative for command line or other tools
 - Export Nipype workflow in X {CWL, NextFlow} and execute with Y {Toil, NextFlow}
 - Force isolated execution and remove reliance on shared disks 
-- update documentation to use 
+- update documentation to use responsive layouts
 
 ### Intermediate
 
