@@ -19,6 +19,7 @@
 - Create a Nipype workflow for scikit-learn cross-validation
 - Create an algorithm comparison workflow and output dashboard
 - Compare and contrast with capabilities with other workflow tools (e.g., Toil, Nextflow)
+- Add support for docker and/or singularity containers
 
 ### Advanced
 
