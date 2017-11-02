@@ -6,6 +6,8 @@ Instructions from release 0.14:
    * git clean -f -d --dry-run
    * git clean -f -d
 
+?. git tag
+
 ---OUTDATED---
 
 1. git pull
