@@ -1,3 +1,13 @@
+Instructions from release 0.14:
+1. `git pull`
+2. `make specs`
+3. uncommitted files?
+4. clean the source tree
+   * git clean -f -d --dry-run
+   * git clean -f -d
+
+---OUTDATED---
+
 1. git pull
 2. make specs
 3. check if there is anything uncommitted
