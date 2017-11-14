@@ -10,8 +10,11 @@ Instructions from release 0.14:
 7. Add previous release to `doc/documentation.rst`
 8. annotated tag, commit, and push
 9. upload to PyPi (`make upload_to_pypi`)
-10. Change `nipype/info.py` to .dev and add a new header "Upcoming Release" to `CHANGES`
-11. Commit and push
+10. update [conda build](https://github.com/conda-forge/nipype-feedstock)
+    * update `recipe/meta.yaml`
+    * test conda build!!
+11. Change `nipype/info.py` to .dev and add a new header "Upcoming Release" to `CHANGES`
+12. Commit and push
 
 ---OUTDATED??---
 
