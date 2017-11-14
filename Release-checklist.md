@@ -5,10 +5,15 @@ Instructions from release 0.14:
 4. clean the source tree
    * git clean -f -d --dry-run
    * git clean -f -d
+5. Modify `CHANGES` (replace "Next release" with release number and date)
+6. Modify `nipype/info.py` and `doc/conf.py` with new release number (remove ".dev")
+7. Add previous release to `doc/documentation.rst`
+8. annotated tag, commit, and push
+9. upload to PyPi (`make upload_to_pypi`)
+10. Change `nipype/info.py` to .dev and add a new header "Upcoming Release" to `CHANGES`
+11. Commit and push
 
-?. git tag
-
----OUTDATED---
+---OUTDATED??---
 
 1. git pull
 2. make specs
