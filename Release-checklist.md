@@ -7,6 +7,8 @@ Instructions from release 0.14:
    * git clean -f -d
 5. Modify `CHANGES` (replace "Next release" with release number and date)
   - make sure to point to milestone page for all PRs
+  - update `.mailmap` `git log --pretty="%aN <%aE> %an <%ae>" | sort | grep -v 'noreply@github.com' | uniq > .mailmap`
+  - arrange `.zenodo.json` by additions
 6. Modify `nipype/info.py` and `doc/conf.py` with new release number (remove ".dev")
 7. Add previous release to `doc/documentation.rst`
 8. update [conda build](https://github.com/conda-forge/nipype-feedstock)
