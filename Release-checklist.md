@@ -16,7 +16,6 @@ Instructions from release 0.14:
     * test conda build!!
 9. annotated tag, commit, and push
 10. upload to PyPi (`make upload_to_pypi`)
-    - remove travis deploy which breaks wheel
-    - upload to pypi locally using twine (both sdist and bdist)
+    - (should trigger on travis when tagged version is pushed)
 11. Change `nipype/info.py` to .dev and add a new header "Upcoming Release" to `CHANGES`
 12. Commit and push
