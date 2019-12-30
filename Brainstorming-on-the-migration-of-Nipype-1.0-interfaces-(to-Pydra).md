@@ -1,4 +1,7 @@
-After some playing around the input/output specs etc. during [#3124](https://github.com/nipy/nipype/pull/3124), it seems that migrating the interfaces is a quite large undertaking:
+After some playing around the input/output specs etc. during [#3124](https://github.com/nipy/nipype/pull/3124), it seems that migrating the interfaces is a quite large undertaking.
+
+## Problem statement
+Migrating the existing interfaces into Python callables. Although defining the `__call__()` method could work out, it would be desirable to make these ported functions more lightweight (and hopefully dropping many dependencies).
 
 ## Input specs
 Input specs seem relatively easy to port:
