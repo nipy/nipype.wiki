@@ -25,3 +25,11 @@ These seem trickier - there is generally very little metadata associated with th
 ## `_run_interface()`
 
 This should be fairly easy for `CommandLine` interfaces, but could be tricky for pure python interfaces.
+
+### Satra's thoughts
+
+- as of a few versions back in nipype, we created an option for interfaces to have minimal representation (just inputspec and outputspec). those should be the easiest to convert. 
+- the interfaces that overwrite parse (e.g., SPM, ANTs), format arg, aggregate and list outputs are going to be the hardest to do. these are also the hardest to convert to CWL/Boutiques
+- our use of dataclasses in pydra is also going to be a bit cumbersome. python's implementation of limitations in dataclasses makes them harder to work with (they don't do dynamic stuff with inheritance well).
+- perhaps we can still have a nipype BaseInterface class derived from the pydra base tasks, but one that allow for us to move code more easily
+- pydra does not do any type checking at this point (other than File type for hashing). to regain that functionality we would have to do additional bits. i have always thought that these would be extensions in pydra that can be enabled or disabled for optimization.
